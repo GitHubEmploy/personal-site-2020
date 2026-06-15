@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, 'IBM Plex Mono', monospace;
+  background: #fdf6e3;
+  color: #073642;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Header */
+header {
+  margin-bottom: 3rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #002b36;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  color: #586e75;
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+/* Sections */
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #002b36;
+  margin-bottom: 1rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid #eee8d5;
+}
+
+p {
+  margin-bottom: 0.8rem;
+  color: #073642;
+}
+
+a {
+  color: #268bd2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Link list */
+.link-list {
+  list-style: none;
+}
+
+.link-list li {
+  margin-bottom: 0.5rem;
+}
+
+.link-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #073642;
+  font-size: 0.95rem;
+}
+
+.link-list a:hover {
+  color: #268bd2;
+}
+
+.link-list i {
+  width: 1.2rem;
+  color: #586e75;
+}
+
+/* Projects */
+.project {
+  margin-bottom: 1.25rem;
+}
+
+.project h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.project h3 a {
+  color: #073642;
+  font-weight: 600;
+}
+
+.project h3 a::before {
+  content: '→ ';
+  color: #268bd2;
+}
+
+.project p {
+  color: #586e75;
+  font-size: 0.9rem;
+  margin-left: 1.2rem;
+}
+
+/* Posts */
+.post-list {
+  list-style: none;
+}
+
+.post-list li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.post-date {
+  color: #93a1a1;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  min-width: 4rem;
+}
+
+.post-list a {
+  color: #073642;
+}
+
+.post-list a:hover {
+  color: #268bd2;
+}
+
+/* Footer */
+footer {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #eee8d5;
+  text-align: center;
+  color: #93a1a1;
+  font-size: 0.85rem;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .container { padding: 2rem 1rem; }
+  h1 { font-size: 1.6rem; }
+  .post-list li { flex-direction: column; gap: 0.1rem; }
+  .project p { margin-left: 0; }
+}
